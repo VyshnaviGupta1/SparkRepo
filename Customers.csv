@@ -1,0 +1,11 @@
+CustomerID,CustomerName,City,State,Gender,Age
+101,Alice,Hyderabad,Telangana,Female,28
+102,Bob,Bangalore,Karnataka,Male,35
+103,Charlie,Chennai,Tamil Nadu,Male,41
+104,David,Pune,Maharashtra,Male,30
+105,Eva,Hyderabad,Telangana,Female,25
+106,Frank,Mumbai,Maharashtra,Male,37
+107,Grace,Delhi,Delhi,Female,29
+108,Harry,Chennai,Tamil Nadu,Male,33
+109,Irene,Bangalore,Karnataka,Female,31
+110,Jack,Hyderabad,Telangana,Male,45

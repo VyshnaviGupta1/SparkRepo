@@ -1,0 +1,9 @@
+ProductID,ProductName,Category,Price
+P101,Laptop,Electronics,65000
+P102,Mobile,Electronics,30000
+P103,TV,Electronics,55000
+P104,Chair,Furniture,4000
+P105,Table,Furniture,7000
+P106,Shoes,Fashion,2500
+P107,T-Shirt,Fashion,1200
+P108,Watch,Accessories,8000
